@@ -300,7 +300,34 @@
   "feature": true
  },
  "chessoff": {
-  "shots": []
+  "shots": [
+   {
+    "file": "shot-1.webp",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "file": "shot-2.webp",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "file": "shot-3.webp",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "file": "shot-4.webp",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "file": "shot-5.webp",
+    "w": 1280,
+    "h": 720
+   }
+  ],
+  "feature": true
  },
  "blockoffparty": {
   "shots": [

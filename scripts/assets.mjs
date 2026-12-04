@@ -11,11 +11,14 @@ const manifest = {};
 for (const [slug, dir] of Object.entries(games)) {
   const out = `public/games/${slug}`;
   fs.mkdirSync(out, { recursive: true });
-  const src = `${ROOT}/${dir}/promo/play-store`;
+  const src = slug === 'chessoff' ? 'art-src/chessoff' : `${ROOT}/${dir}/promo/play-store`;
   const m = { shots: [] };
   const icon = fs.existsSync(`${src}/icon-512.png`) ? `${src}/icon-512.png` : `${ROOT}/${dir}/art-src/icon-1024.png`;
   await sharp(icon).resize(256, 256).webp({ quality: 88 }).toFile(`${out}/icon.webp`);
-  if (fs.existsSync(`${src}/feature-graphic-1024x500.png`)) {
+  if (slug === 'chessoff') {
+    await sharp(`${src}/screenshot-2-title.png`).resize(1024, 576).extract({ left: 0, top: 0, width: 1024, height: 500 }).webp({ quality: 82 }).toFile(`${out}/feature.webp`);
+    m.feature = true;
+  } else if (fs.existsSync(`${src}/feature-graphic-1024x500.png`)) {
     await sharp(`${src}/feature-graphic-1024x500.png`).webp({ quality: 82 }).toFile(`${out}/feature.webp`);
     m.feature = true;
   }
