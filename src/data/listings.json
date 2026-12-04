@@ -1,0 +1,341 @@
+{
+ "offpool": {
+  "title": "Off Pool: 8 Ball Billiards",
+  "short": "Offline pool game with 8 ball and 9 ball billiards, career halls and boss fights",
+  "blocks": [
+   {
+    "p": "Off Pool is an offline pool game for anyone who loves 8 ball and 9 ball billiards. Shoot quick matches or climb a long career through 10 neon pool halls, with no internet needed."
+   },
+   {
+    "p": "Aim your cue, add spin and power, and clear the table. Play US 8-Ball, UK 8-Ball and 9-Ball, plus fast special rules like 3-Ball, Knockout, Rapid Fire and Rotation."
+   },
+   {
+    "h": "POOL CAREER"
+   },
+   {
+    "p": "Climb through 10 pool halls. Each hall has its own table, its own boss and four games in different rule sets. Beat the boss to unlock the next hall and win power-ups for tough shots."
+   },
+   {
+    "h": "QUICK MATCH AND TOURNAMENT"
+   },
+   {
+    "ul": [
+     "Quick Match: pick a table, a rule set and an opponent and start playing right away.",
+     "Tournament: knock out your rivals in a bracket and take the trophy home.",
+     "Every opponent has their own playing style."
+    ]
+   },
+   {
+    "h": "REAL BILLIARDS PHYSICS"
+   },
+   {
+    "ul": [
+     "Ball physics with follow, draw and side spin (english)",
+     "Cut shots, bank shots, combos and big breaks",
+     "Clear aiming line and power bar made for touch screens",
+     "Tutorial and optional hints that teach spin, cut shots and breaks"
+    ]
+   },
+   {
+    "h": "PRO SHOP AND PROGRESS"
+   },
+   {
+    "ul": [
+     "Spend your winnings on cues, gloves and chalk with real stat bonuses",
+     "Level up, earn coins and XP and unlock gear",
+     "Power-ups won in the career help with the hardest tables",
+     "Profile with your wins, pots and longest streak"
+    ]
+   },
+   {
+    "h": "PLAY POOL OFFLINE"
+   },
+   {
+    "p": "Off Pool works without wifi, so you can play billiards on a flight, on the train or anywhere with a weak signal. Your progress is saved on your device."
+   }
+  ]
+ },
+ "offcarrom": {
+  "title": "Off Carrom: Carrom Board Game",
+  "short": "Offline carrom board with a career of 10 venues, boss matches and power-ups",
+  "blocks": [
+   {
+    "p": "Off Carrom is an offline carrom board game with a warm wooden look, made for quick matches and a long career. Flick the striker, pocket your coins and cover the queen, with no internet needed."
+   },
+   {
+    "p": "Slide your striker along the baseline, aim, set the power and flick. Play Classic carrom, Freestyle and B&W Duel, plus fast special rules like Rapid Fire, Knockout, Queen's Gambit, Target Practice, Bank Shots, Sprint and Combo Chain."
+   },
+   {
+    "h": "CARROM CAREER"
+   },
+   {
+    "p": "Play through 10 venues, each with its own board, its own boss and four games in different rule sets. Win to unlock the next venue and earn power-ups for tricky boards."
+   },
+   {
+    "h": "CARROM GAME MODES"
+   },
+   {
+    "ul": [
+     "Classic: whites against blacks, and remember to cover the queen.",
+     "Freestyle: pocket any coin, first to 100 points wins.",
+     "B&W Duel: 7 coins each, no queen, with a shot clock.",
+     "Quick Match: pick a board, a rule set and an opponent and play right away.",
+     "Tournament: beat every rival in a knockout bracket to win the trophy."
+    ]
+   },
+   {
+    "h": "REAL CARROM PHYSICS"
+   },
+   {
+    "ul": [
+     "Rebounds, cuts, bank shots and combos that behave like a real board",
+     "Drag the striker or use the slider, then aim with a clear guide line",
+     "Power bar and a big flick button made for touch screens",
+     "Tutorial and optional hints that teach aiming, power and bank shots"
+    ]
+   },
+   {
+    "h": "SHOP AND PROGRESS"
+   },
+   {
+    "ul": [
+     "Spend your winnings on strikers, grips and board powder with real stat bonuses",
+     "Level up, earn coins and XP and unlock new gear",
+     "A roster of opponents, each with their own style",
+     "Profile with your wins and stats"
+    ]
+   },
+   {
+    "h": "PLAY CARROM OFFLINE"
+   },
+   {
+    "p": "Off Carrom works without wifi, so you can play a carrom board game at home, on the train or anywhere. Your progress is saved on your device."
+   }
+  ]
+ },
+ "offbowling": {
+  "title": "Off Bowling: Bowling Offline",
+  "short": "Arcade bowling game with 8 locations, boss matches, medals and a bowler shop",
+  "blocks": [
+   {
+    "p": "Off Bowling is an arcade bowling game you can play offline, made for quick one-hand play. Roll strikes, pick up spares and win medals across 8 colourful locations, with no internet needed."
+   },
+   {
+    "p": "Drag the ball to place it, lock your aim, hit the power at the right moment and hold the screen edges to curve the ball into the pocket. A zoom camera follows your ball right into the pins."
+   },
+   {
+    "h": "BOWLING CAREER"
+   },
+   {
+    "p": "Play 8 locations, each with 8 events and a boss match. The rules change every event: versus matches, score targets, strike challenges, heavy pins, obstacles to dodge, combos, rings to collect, spare conversions and no-gutter games. Win bronze, silver and gold medals and unlock the next location."
+   },
+   {
+    "h": "BOWLING GAME MODES"
+   },
+   {
+    "ul": [
+     "Career: 8 locations, 64 events and 8 bosses.",
+     "Quick Match: pick a bowler, a game type, an opponent and a location.",
+     "Tournament: a 16-bowler knockout for the trophy.",
+     "Missions that track your progress in every mode."
+    ]
+   },
+   {
+    "h": "SHOP AND BOWLERS"
+   },
+   {
+    "ul": [
+     "12 bowling balls and 16 bowlers, each with rising stats",
+     "Find tickets on the lane and open them for prizes",
+     "Earn coins from every game and upgrade your gear"
+    ]
+   },
+   {
+    "h": "EASY TO PLAY, HARD TO MASTER"
+   },
+   {
+    "ul": [
+     "Simple touch controls for one hand, in portrait",
+     "Hook and curve shots with spin",
+     "Satisfying pin physics, glossy neon lanes and painted locations",
+     "A tutorial you can switch on or off in Options"
+    ]
+   },
+   {
+    "h": "PLAY BOWLING OFFLINE"
+   },
+   {
+    "p": "Off Bowling works without wifi, so you can bowl a quick game on the bus, on a flight or anywhere. Your progress is saved on your device."
+   }
+  ]
+ },
+ "battlebash": {
+  "title": "BattleBash: Arcade Fighting",
+  "short": "Offline retro arcade fighting game with 40 fighters, combos and special moves",
+  "blocks": [
+   {
+    "p": "BattleBash is a retro arcade fighting game in the style of the 16-bit classics. Pick from 40 original fighters and battle through fast one-on-one fights, offline and with touch controls built for phones."
+   },
+   {
+    "p": "Punch, kick, block, sweep and throw, then cancel your hits into a special move for big combos. Every fighter has their own look, their own stats and their own special."
+   },
+   {
+    "h": "40 FIGHTERS"
+   },
+   {
+    "p": "Humans, beasts, undead, elementals, robots and more. Read every fighter's bio and stats in the Characters screen and watch a live demo of all their moves before you choose."
+   },
+   {
+    "h": "FIGHTING GAME MODES"
+   },
+   {
+    "ul": [
+     "Arcade: pick a fighter and climb a ladder of 10, 20 or all 39 opponents. Lose and you can continue.",
+     "Exhibition: choose any two fighters, the number of rounds, the time limit and the arena, then fight.",
+     "High scores and a profile with your career stats."
+    ]
+   },
+   {
+    "h": "COMBOS AND SPECIALS"
+   },
+   {
+    "ul": [
+     "Light and heavy punches and kicks, uppercuts, sweeps, blocks and throws",
+     "A special move for every fighter, with combos that cancel into it",
+     "CPU opponents with adjustable difficulty",
+     "Game speed, screen shake and sound options"
+    ]
+   },
+   {
+    "h": "5 ARENAS"
+   },
+   {
+    "p": "Fight across 5 parallax arenas, each with its own mood and music."
+   },
+   {
+    "h": "CONTROLS"
+   },
+   {
+    "ul": [
+     "On-screen virtual stick and buttons made for phones",
+     "Gamepad support",
+     "Short rounds that are easy to pick up and hard to master"
+    ]
+   },
+   {
+    "h": "PLAY OFFLINE"
+   },
+   {
+    "p": "BattleBash works without wifi. The whole game is drawn in code and the music is synthesised, so the download stays small and it runs on most phones."
+   }
+  ]
+ },
+ "robotsvsaliens": {
+  "title": "Robots vs Aliens: Lane Defense",
+  "short": "Tower defense strategy: build robots, manage heat and stop the alien invasion",
+  "blocks": [
+   {
+    "p": "Robots vs Aliens is a lane defense strategy game: the aliens have landed and only your robots stand between them and the city. Build generators and shooters on the road, hold every lane and stop the alien invasion. It plays offline, like a classic tower defense game with its own twists."
+   },
+   {
+    "h": "WHAT MAKES THIS DEFENSE GAME DIFFERENT"
+   },
+   {
+    "ul": [
+     "Grid power: energy flows in from the city grid on its own and generators add more. There is nothing to tap.",
+     "Heat: every shot builds heat and a robot at 100% jams. Coolant Pumps keep the whole line firing.",
+     "MOVE tool: pick a robot up and put it on another tile for a small fee. Dodge a strike or rescue a weak lane.",
+     "Defense gates: the first breach in a lane sets off an EMP wave that blasts and stuns nearby aliens.",
+     "Road hazards: brownouts, harbor tide surges that stun whole lanes, and orbital strikes with a warning marker."
+    ]
+   },
+   {
+    "h": "CAMPAIGN"
+   },
+   {
+    "p": "6 roads with 30 levels each: Downtown, Night Market, Harbor, Refinery, Overpass and the Landing Zone, told through short story cinematics. Boss fights at levels 10, 20 and 30, and a finale against Commander Zorg."
+   },
+   {
+    "h": "26 ROBOTS AND 22 ALIENS"
+   },
+   {
+    "p": "Generators, shooters, lobbers, walls, traps and support robots, unlocked as you play. Learn every alien in the Codex and find the right counter."
+   },
+   {
+    "h": "MORE MODES"
+   },
+   {
+    "ul": [
+     "Endless mode: survive as many waves as you can",
+     "Skirmish and a Daily Challenge",
+     "Supply Drop and Stronghold challenges, plus 8 Tactics puzzles",
+     "Workshop upgrades bought with coins, achievements and a profile"
+    ]
+   },
+   {
+    "h": "PLAY OFFLINE"
+   },
+   {
+    "p": "Robots vs Aliens works without wifi and your progress is saved on your device. Smooth touch controls are made for phones and tablets."
+   }
+  ]
+ },
+ "ashbreak": {
+  "title": "Ashbreak: Run and Gun Shooter",
+  "short": "Retro action platformer: 10 heroes, 6 missions, boss fights and power weapons",
+  "blocks": [
+   {
+    "p": "Ashbreak is a retro run and gun shooter and action platformer. Run, jump and shoot through six missions, beat the bosses and break the Overmind. It plays offline with touch controls or a gamepad."
+   },
+   {
+    "p": "Choose from 10 heroes and blast your way through waves of soldiers, machines and mid-bosses. Collect weapons, rescue hostages, ride a tank and find secrets hidden in every mission."
+   },
+   {
+    "h": "RUN AND GUN ACTION"
+   },
+   {
+    "ul": [
+     "8-direction aiming, crouch shots, jumps, dash and bombs",
+     "5 weapons: machine gun, spread, laser, flame and homing shots",
+     "Pick up the same weapon again to level it up",
+     "Ambush zones, mid-bosses and a rideable tank"
+    ]
+   },
+   {
+    "h": "6 MISSIONS AND BOSS FIGHTS"
+   },
+   {
+    "p": "Play missions 1 to 5 in any order. Every boss you beat grants a new ability: Double Jump, Air Dash, Wall Jump, Energy Shield or Overdrive. Beat all five to unlock the final mission, the Reactor Core."
+   },
+   {
+    "h": "SECRETS AND UPGRADES"
+   },
+   {
+    "p": "New abilities open paths in earlier missions. Find Energy Tanks for more health, rescue hostages for rewards and chase a high score on every stage."
+   },
+   {
+    "h": "10 HEROES"
+   },
+   {
+    "p": "Each hero has their own look and style. Pick a favourite and take them through the whole campaign."
+   },
+   {
+    "h": "CONTROLS"
+   },
+   {
+    "ul": [
+     "On-screen stick and buttons made for phones",
+     "Gamepad support",
+     "Easy, Normal and Hard difficulty",
+     "Checkpoints that restore your health"
+    ]
+   },
+   {
+    "h": "PLAY OFFLINE"
+   },
+   {
+    "p": "Ashbreak works without wifi and saves your progress on your device. The whole game is drawn in code, so the download stays small."
+   }
+  ]
+ }
+}
